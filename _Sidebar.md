@@ -5,3 +5,4 @@
     * [EasyML User's Guide](EasyML-User's-Guide)
 * **Tips For Developers**
 * **Problem Summary**
+    * [EasyML Install Common Problems](Summary-About-EasyML-Install-Common-Problems)
