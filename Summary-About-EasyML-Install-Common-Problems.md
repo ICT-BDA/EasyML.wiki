@@ -1,5 +1,3 @@
-## Summary About EasyML Install Common Problems##
-
 ### （1）Install Enviromment
 
 - **Issues 1: Can't visit http://hadoop-master:11000/oozie/ and prompt IO_ERROR: java.net.ConnectException: Connection refused**
@@ -32,7 +30,7 @@
 <img src="http://orwensdqy.bkt.clouddn.com/bug_login_error.png" width = "100%" alt="Origin_images"/>
 
 in the pom.xml the dom4j and oozie-client have the different version about xml-api.jar, which we need xml-api-1.4.01 in oozie-client.
-<img src="http://orwensdqy.bkt.clouddn.com/bug_xml_version.png" width = "90%" alt="Origin_images"/>
+<img src="http://orwensdqy.bkt.clouddn.com/bug_xml_version.png" width = "100%" alt="Origin_images"/>
 
 So we need to exclude the dom4j xml-apis(We have update this in our project).
 >            <dependency>
