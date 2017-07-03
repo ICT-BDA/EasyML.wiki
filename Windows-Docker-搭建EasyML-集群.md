@@ -1,7 +1,3 @@
-## Windows Docker部署BDA系统 ##
-
-
-
 ### （1）安装windows版本docker ###
 安装参考链接：[http://blog.csdn.net/tina_ttl/article/details/51372604](http://blog.csdn.net/tina_ttl/article/details/51372604)
 
