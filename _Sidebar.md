@@ -6,3 +6,4 @@
 * **Tips For Developers**
 * **Problem Summary**
     * [EasyML Install Common Problems](Summary-About-EasyML-Install-Common-Problems)
+    * [Fix bugs in dockerfile](Fix-bugs-in-dockerfile-(Google-Drive-version))
