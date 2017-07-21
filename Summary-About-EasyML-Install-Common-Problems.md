@@ -190,6 +190,7 @@ in order to give all user permission to control the dir. We also should change t
 
  >     	hdfs dfs -chmod 777 /stage
  >     	hdfs dfs -chmod 777 /EML
+ >      hdfs dfs -chmod 777 /mr-history
 
 The EML directory contains the EasyML dataset, program, oozie job data. So we should also give all user permission to control this dir.
 
