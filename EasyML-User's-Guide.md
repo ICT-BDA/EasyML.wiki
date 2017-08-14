@@ -204,3 +204,29 @@
 <div align = center>
 <img src = "http://orwensdqy.bkt.clouddn.com/use_search.png" >
 </div>
+
+### 后台管理
+
+EasyML提供管理员账户，可以通过管理员账户进入EasyML后台管理，进行程序、数据、账户、目录的管理。
+
+管理员账户：`admin`   密码：`123456`
+
+管理员拥有删除系统程序、数据等的权限
+<div align = center>
+<img src = "http://orwensdqy.bkt.clouddn.com/eml_admin.png" >
+</div>
+
+管理员可以修改系统所有注册用户的权限。管理员可以删除某个系统注册用户，同时可以通过权限编辑给予系统注册用户特定的权限
+<div align = center>
+<img src = "http://orwensdqy.bkt.clouddn.com/eml_admin_user.png" >
+</div>
+
+管理员可以管理系统目录，通过点击 `Data`或`Prog`，在弹框中输入需要创建的目录名称及其路径即可创建一个新目录。**默认情况下新创建的目录（即若目录为空，则不显示该目录）不会在EML目录中显示，但会在上传数据或上传程序中显示创建的目录**。
+<div align = center>
+<img src = "http://orwensdqy.bkt.clouddn.com/eml_admin_category.png" >
+</div>
+
+被指定具有管理员权限的用户，在登录系统后，右上角会显示`Manager`的管理员入口，可以通过该入口进入管理员界面进行后台管理
+<div align = center>
+<img src = "http://orwensdqy.bkt.clouddn.com/eml_admin_entry.png" >
+</div>
