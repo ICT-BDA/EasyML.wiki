@@ -36,7 +36,7 @@ After completing all steps mentioned in Github:QuickStart section, When you visi
 
 (2) second, you should check whether mysql container is working or not, if it is not, one of reason is that available memory is not enough. Therefore, you should increase your system memory and restart your mysql container again.
 
-(3) If above steps are ok, you can visit [google drive disk](https://drive.google.com/open?id=0B5Lj6qkCMBbFWW5uYlJwb2drb1k) or [Baidu Cloud](https://pan.baidu.com/s/1jH6SToy) to download the latest EMLStudio.war(located in
+(3) If above steps are ok, you can visit [google drive disk](https://drive.google.com/open?id=0B5Lj6qkCMBbFWW5uYlJwb2drb1k) or [Baidu Cloud](https://pan.baidu.com/s/1c2jGcJe) to download the latest EMLStudio.war(located in
 `/cluster/config/EMLStudio.war`)，and copy to hadoop-master container tomcat webapps directory by using below command.
 
 >     docker cp your_dir/EMLStudio.war hadoop-master:/usr/local/tomcat/webapps/    //Copy file from your own entity machine to docker continer
