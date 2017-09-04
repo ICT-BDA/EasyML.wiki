@@ -31,6 +31,7 @@
 ![Alt text](http://otn0ti3rn.bkt.clouddn.com/data_success.png)</br>
 
 之后就可以在目录下查看已上传的Data</br>
+
 ![Alt text](http://otn0ti3rn.bkt.clouddn.com/data_select.png)</br>
 ### 1.2.1 上传分布式program
 
