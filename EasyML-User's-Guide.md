@@ -186,7 +186,7 @@
 
 对于用户自己上传的数据，可以进行**升级**和**编辑**。升级需要重新传程序压缩包，而编辑不需要。
 <div align = center>
-<img src = "http://orwensdqy.bkt.clouddn.com/use_edit.png" >
+<img src = "http://orwensdqy.bkt.clouddn.com/use_edit1.png" >
 </div>
 
 #### 删除
@@ -220,7 +220,7 @@ EasyML提供管理员账户，可以通过管理员账户进入EasyML后台管�
 #### 用户管理
 管理员可以修改系统所有注册用户的权限。管理员可以删除某个系统注册用户，同时可以通过权限编辑给予系统注册用户特定的权限
 <div align = center>
-<img src = "http://orwensdqy.bkt.clouddn.com/eml_admin_user.png" >
+<img src = "http://orwensdqy.bkt.clouddn.com/eml_admin_user1.png" >
 </div>
 
 #### 目录管理
