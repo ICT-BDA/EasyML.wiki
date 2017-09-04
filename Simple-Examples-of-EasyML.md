@@ -161,9 +161,6 @@ object WordCount {
 上传成功后你会看到这个提示</br>
 ![Alt text](http://otn0ti3rn.bkt.clouddn.com/data_success.png)</br>
 
-之后就可以在目录下查看已上传的Program</br>
-![Alt text](http://otn0ti3rn.bkt.clouddn.com/program_select.png)</br>
-
 ### 1.2.2 上传单机program
 #### 程序功能简介
 - FileSplit 文件内容分割，读取一个文件中的内容按照特定的比例分别存入两个文件
