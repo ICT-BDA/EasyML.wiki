@@ -288,7 +288,8 @@ object filesplit {
 #### WordCount
 ![Alt text](http://otn0ti3rn.bkt.clouddn.com/result.png)</br>
 #### FileSplit
-![Alt text](http://otn0ti3rn.bkt.clouddn.com/result2.png)</br>
+![Alt text](http://otn0ti3rn.bkt.clouddn.com/result2-1.png)</br>
+![Alt text](http://otn0ti3rn.bkt.clouddn.com/result2-2.png)</br>
 ## 二、注意事项
 
 1. 所执行的程序必须有明确的输入或输出，且在运行中无任何形式的交互 -- 例如按下回车或是输入y/n
