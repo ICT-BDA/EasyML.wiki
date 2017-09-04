@@ -7,11 +7,13 @@
 - [WordCount.zip（无Parameter）](http://pan.baidu.com/s/1o8SdI9W)</br>
 - [WordCount.zip（有Parameter）](http://pan.baidu.com/s/1miOJZVq)</br>
 ###### 单机程序
-- [FileSplit（无Parameter）](http://pan.baidu.com/s/1i5d2XoT)
-
+- [FileSplit.zip（无Parameter）](http://pan.baidu.com/s/1i5d2XoT)
 ###### 测试文本文件
 - [WordCount_test.txt](http://pan.baidu.com/s/1qYgC4JM)</br>
-
+###### 程序源文件
+- [WordCount.scala（无Parameter）](http://pan.baidu.com/s/1ccvycI)</br>
+- [WordCount.scala（有Parameter）](http://pan.baidu.com/s/1geSHMdd)</br>
+- [FileSplit.scala（无Parameter）](http://pan.baidu.com/s/1eR3bxDo)
 ## 一、搭建流程
 
 ### 1.1 上传data
@@ -38,7 +40,7 @@
 #### 程序功能简介
 - WordCount 词频统计，将一个文件中使用的词汇及其使用次数统计后输出
 
-点击 `Upload Program `上传程序 本次上传的是无Parameter的版本
+点击 `Upload Program `上传程序 本次上传的是 WordCount.zip（无Parameter）
 ![Alt text](http://otn0ti3rn.bkt.clouddn.com/program_updat.png)</br>
 
 <mark>面板的详细说明请参照[EasyML User's Guide](https://github.com/ICT-BDA/EasyML/wiki/EasyML-User's-Guide)</mark></br>
@@ -153,9 +155,9 @@ object WordCount {
 ##### CMD
 - CMD及参数都配置完后，点击`Generate`，你就会看到一条完整的CMD
 ![Alt text](http://otn0ti3rn.bkt.clouddn.com/generate.png)
-- 可以看出，Parameter字段内容以`--'Parameter'`生成在了真正的参数之前。</br>对应的type为`in` 解析为：{in:`Value`:"`description`"}</br>
-`out`解析为：{out:`Value`:"`description`'"}</br>
-`string`解析为：["`description`":string:default,"`Default`"]
+- 可以看出，Parameter字段内容以`--'Parameter'`生成在了真正的参数之前。</br>对应的type为`in` 解析为：{in:`Value`:"`description`"}，代表输入文件
+`out`解析为：{out:`Value`:"`description`'"}，代表输出文件
+`string`解析为：["`description`":string:default,"`Default`"]，代表String类参数
 - 在最后程序执行时，它会被替换为`spark-submit --class word.WordCount wordcount.jar --input_pt '文件名' --output_pt '文件名' --appname 'wordcount'`
 
 以上步骤都完成后，点击`Submit`按钮开始上传Program</br>
@@ -166,7 +168,7 @@ object WordCount {
 #### 程序功能简介
 - FileSplit 文件内容分割，读取一个文件中的内容按照特定的比例分别存入两个文件
 
-点击 `Upload Program `上传程序
+点击 `Upload Program `上传程序，本次上传的是FileSplit.zip（无Parameter）
 ![Alt text](http://otn0ti3rn.bkt.clouddn.com/program_updat2.png)</br>
 <mark>参数说明请参照1.2.1</mark>
 
@@ -287,11 +289,13 @@ object filesplit {
 [EML WeChat Group](https://github.com/ICT-BDA/EasyML/issues/21)
 
 ### 1.4 结果展示
+右键代表输出的绿色点，点击结果预览即可看到本次程序的运行结果
+![Alt text](http://otn0ti3rn.bkt.clouddn.com/result_show.png)</br>
 #### WordCount
-![Alt text](http://otn0ti3rn.bkt.clouddn.com/result.png)</br>
+- ![Alt text](http://otn0ti3rn.bkt.clouddn.com/result.png)</br>
 #### FileSplit
-![Alt text](http://otn0ti3rn.bkt.clouddn.com/result2-1.png)</br>
-![Alt text](http://otn0ti3rn.bkt.clouddn.com/result2-2.png)</br>
+- ![Alt text](http://otn0ti3rn.bkt.clouddn.com/result2-1.png)</br>
+- ![Alt text](http://otn0ti3rn.bkt.clouddn.com/result2-2.png)</br>
 ## 二、注意事项
 
 1. 所执行的程序必须有明确的输入或输出，且在运行中无任何形式的交互 -- 例如按下回车或是输入y/n
