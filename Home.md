@@ -35,12 +35,12 @@ Pull 整个项目，并准备好必需的环境和开发工具， 按照 **[Quic
 ## 怎样使用 Easy ML Studio？ 
 在运行 Easy ML 之后，你可以访问系统首页：`http://localhost:18080/EMLStudio.html`，使用我们提供的官方账号： `bdaict@hotmail.com`，密码： `bdaict`登入系统。为了最佳的用户体验，我们建议使用 Chrome 浏览器。
 <div align=center>
-<img src="http://orwensdqy.bkt.clouddn.com/home_page.png" width="90%  alt="Homepage"/>
+<img src="http://orwensdqy.bkt.clouddn.com/home_page1.png" width="90%  alt="Homepage"/>
 </div>
 
 * 如下图所示，用户可以根据左边菜单栏选择算法和数据集创建一个机器学习任务（一个数据流 DAG）。用户可以点击选择在 `Program` 和 `Data` 菜单项下面的算法和数据集，同样也可以点击 `Job` 菜单项中选择我们提供的一些示例任务，通过复制操作，在复制的图中做一些必要的修改形成新的任务。 用户同样可以在右边的菜单修改任务信息和每一个结点的参数值。任务中的结点可以对应于单机 Linux 程序或在 Spark、Hadoop Map-Reduce 上运行的分布式程序。
 <div align=center>
-<img src="http://orwensdqy.bkt.clouddn.com/job_construct.png" width="90%  alt="job_structure"/>
+<img src="http://orwensdqy.bkt.clouddn.com/job_construct1.png" width="90%  alt="job_structure"/>
 </div>
 
 * 在点击了 submit 按钮后，该任务被提交给云端运行。每个节点的状态由不同的颜色表示（黄色：正在运行；红色：失败；绿色：成功），如下图所示：
@@ -56,7 +56,7 @@ Pull 整个项目，并准备好必需的环境和开发工具， 按照 **[Quic
 
 * 在任务执行结束后（无论成功与否），用户可以在该任务图中继续修改，并再次提交运行，如下图所示。系统只会执行图中因修改而影响到的节点以及上次执行过程中未成功的节点。而修改未影响到的节点输出的将直接重用，用以节省运行时间和系统资源。
 <div align=center>
-<img src="http://orwensdqy.bkt.clouddn.com/job_reuse_submit.png" width="90%  alt="job_stdout"/>
+<img src="http://orwensdqy.bkt.clouddn.com/job_reuse_submit1.png" width="90%  alt="job_stdout"/>
 </div>
 
 * 用户可以通过上传自己的算法包和数据集来构建自己的任务，并分享给他人。 用户点击 
