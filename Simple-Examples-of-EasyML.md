@@ -269,7 +269,7 @@ object filesplit {
 
 之后就可以在目录下查看已上传的Program</br>
 
-![Alt text](http://otn0ti3rn.bkt.clouddn.com/program_select.png)</br>
+![Alt text](http://otn0ti3rn.bkt.clouddn.com/program_se.png)</br>
 
 ### 1.3 提交任务
 首先点击`Create Job`新建一个空任务</br>
