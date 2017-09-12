@@ -41,7 +41,7 @@
 * 在绘制好任务和调整完参数之后,用户就可提交任务给服务端执行了，注意要输入一个有效的**Job Name**，还可以根据需要输入任务的**描述信息(Description)**，然后点击`Submit`进行提交：
 
 <div align = center>
-<img src = "http://orwensdqy.bkt.clouddn.com/use_submit.png" width = "90%">
+<img src = "http://orwensdqy.bkt.clouddn.com/use_submit1.png" width = "90%">
 </div>
 
 * 提交完任务之后，系统会自动跳转到监控状态页。
@@ -84,7 +84,7 @@
 </div>
 
 <div align = center>
-<img src = "http://orwensdqy.bkt.clouddn.com/use_std_error.png" width = "90%" >
+<img src = "http://orwensdqy.bkt.clouddn.com/use_std_error1.png" width = "90%" >
 </div>
 
 * 查看结果数据，可以用鼠标右键点击需要查看的节点的绿色输出点，然后系统会自动弹出数据预览面板：
