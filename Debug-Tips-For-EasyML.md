@@ -13,7 +13,7 @@
 
 * 点击具体的要查看的某个job，页面会弹出job的详细信息页面，**若弹出的界面不完整，请右键Chrome浏览器，在放大缩小中将页面缩小即可弹出完整页面**。
 <div align=center>
-<img src="http://orwensdqy.bkt.clouddn.com/debug_oozie_jobdesc1.png" width="100%" />
+<img src="http://orwensdqy.bkt.clouddn.com/debug_oozie_jobdesc2.png" width="100%" />
 </div>
 各个Tab含义如下：
 
@@ -34,7 +34,7 @@
 
 * 通过点击Action对应的`Console url`，链接会跳转到`Job history server`对应的job中，每个action的执行相当于是一个Hadoop Job。可以通过`Hadoop history server`查看其对应节点的相关日志信息。
 <div align=center>
-<img src="http://orwensdqy.bkt.clouddn.com/debug_jobtracker.png" width="100%" />
+<img src="http://orwensdqy.bkt.clouddn.com/debug_jobtracker1.png" width="100%" />
 </div>
 
 * 当然，还可以通过到Oozie的安装目录下查看Oozie的job运行日志。
@@ -60,12 +60,12 @@
 
 - **yarn地址**：[http://hadoop-master:8088/cluster](http://hadoop-master:8088/cluster "http://hadoop-master:8088/cluster")。可通过yarn查看任务的资源调度信息及任务提交状态
 <div align=center>
-<img src="http://orwensdqy.bkt.clouddn.com/debug_yarn.png" width="100%" />
+<img src="http://orwensdqy.bkt.clouddn.com/debug_yarn1.png" width="100%" />
 </div>
 
 - **History Server地址**：[http://hadoop-master:19888/jobhistory/](http://hadoop-master:19888/jobhistory/ "http://hadoop-master:19888/jobhistory/")。Job history中的每个job与yarn中的每个application一一对应（即job id一致）
 <div align=center>
-<img src="http://orwensdqy.bkt.clouddn.com/debug_jobhistory.png" width="100%" />
+<img src="http://orwensdqy.bkt.clouddn.com/debug_jobhistory1.png" width="100%" />
 </div>
 
 - 除上述WEB UI之外，还可以通过进入`hadoop-master`容器的`/usr/local/hadoop/logs`目录中查看**Console日志**
@@ -96,11 +96,11 @@
 - 在EasyML平台构建任务并提交之后，界面会自动进入监控状态，可以通过监控界面查看到各个Action的运行状态，若Action显示红色，则表示Action执行失败，此时可通过右键Action，选择`Show Std Error`查看程序运行错误日志。**该错误日志只显示程序本身的错误日志**，因Hadoop集群或Oozie本身提交任务失败而造成的错误无法显示。
 
 <div align = center>
-<img src = "http://orwensdqy.bkt.clouddn.com/debug_emlerror.png" width = "100%" >
+<img src = "http://orwensdqy.bkt.clouddn.com/debug_emlerror1.png" width = "100%" >
 </div>
 
 <div align = center>
-<img src = "http://orwensdqy.bkt.clouddn.com/use_std_error.png" width = "100%" >
+<img src = "http://orwensdqy.bkt.clouddn.com/use_std_error1.png" width = "100%" >
 </div>
 
 ### Eclipse或IDEA查看运行日志
@@ -120,7 +120,7 @@
 - EasyML前端采用GWT技术，GWT可以使用 Java 编程语言编写 AJAX 前端，然后 GWT 会交叉编译到优化的JavaScript 中，而 JavaScript 可以自动在所有主要浏览器上运行。因此对于前端的日志查看，可以通过在EasyML网页上，右键浏览器选择`检查`，在显示的开发者界面中点击`Console`，在Console中会显示所有在EasyML工程client端显示的日志，通过引入`import java.util.logging.Logger`类即可。
 
 <div align = center>
-<img src = "http://orwensdqy.bkt.clouddn.com/debug_gwtlog.png" width = "100%" >
+<img src = "http://orwensdqy.bkt.clouddn.com/debug_gwtlog1.png" width = "100%" >
 </div>
 
 - 当然，你也可以通过在代码中关键点添加`Window.alert`来进行前端代码的调试。
