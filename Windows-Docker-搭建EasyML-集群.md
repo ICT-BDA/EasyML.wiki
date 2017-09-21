@@ -2,7 +2,7 @@
 安装参考链接：[http://blog.csdn.net/tina_ttl/article/details/51372604](http://blog.csdn.net/tina_ttl/article/details/51372604)
 
 - 从官网上下载 DockerToolBox.exe，根据链接中的安装说明进行toolbox.exe安装
-- 需要选择一台CPU支持**VT-X/AMD-v**功能的电脑。如何验证：进入BIOS，查看是否有`Virtualization Technology`，需要将`Enable`
+- 需要选择一台CPU支持**VT-X/AMD-v**功能的电脑，并启用该功能。如何验证及启用：进入BIOS，查看是否有`Virtualization Technology`，设置其为`Enable`启用该功能。
 - 打开Oracle VM VirtualBox,在default的虚拟机上，调整内存大小为4g以上
 ，保存该虚拟机（Docker默认安装在名字为default的虚拟机上）
 - 建议系统内存大小至少8G及以上，硬盘容量至少10G及以上，否则会出现容器无法启动或电脑卡死的问题
