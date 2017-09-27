@@ -7,11 +7,11 @@
 ，保存该虚拟机（Docker默认安装在名字为default的虚拟机上）
 - 建议系统内存大小至少8G及以上，硬盘容量至少10G及以上，否则会出现容器无法启动或电脑卡死的问题
 
-注：关于版本。
+**注：关于版本（执行步骤一致，仅容器个数不一致）**
 
-  **a、简化版Docker安装（仅保留hadoop-master）**：[下载链接](https://pan.baidu.com/s/1b3kMAU)
+  a、简化版Docker安装（仅保留hadoop-master）：[下载链接](https://pan.baidu.com/s/1b3kMAU)
 
-  **b、分布式版Docker安装（1个hadoop-master,2个hadoop-slave）**：[下载链接](https://pan.baidu.com/s/1miFXzVq)
+  b、分布式版Docker安装（1个hadoop-master,2个hadoop-slave）：[下载链接](https://pan.baidu.com/s/1miFXzVq)
 
 ### （2）安装mysql数据库镜像 ###
 
