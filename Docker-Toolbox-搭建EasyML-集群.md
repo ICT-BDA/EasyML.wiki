@@ -1,4 +1,4 @@
-## _本文以windows系统为例，介绍如何使用docker toolbox搭建EasyML集群。Mac系统的流程类似，这里不详细介绍。_
+### _本文以windows系统为例，介绍如何使用docker toolbox搭建EasyML集群。其搭建流程也适用于Mac系统。_
 ### （1）安装windows版本docker ###
 安装参考链接：[http://blog.csdn.net/tina_ttl/article/details/51372604](http://blog.csdn.net/tina_ttl/article/details/51372604)
 
