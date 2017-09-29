@@ -17,7 +17,7 @@
 ### （2）安装mysql数据库镜像 ###
 
 
-- 点击Docker Quickstart Terminal.exe，进入安装主文件夹目录
+- 点击Docker Quickstart Terminal.exe，从CMD Line中进入安装主文件夹**（指网盘上下载的EML安装包解压之后的目录，/EML/Environment/）**目录
 
 **a、在线安装**
 
@@ -60,10 +60,10 @@
 
 
 ### （4）执行build.sh脚本 ###
-下载及安装一些软件、配置目录，生成镜像。所有的安装软件安装在容器中的/usr/local/目录下。
+该脚本用于下载及安装一些软件、配置目录，生成镜像。所有的安装软件安装在容器中的/usr/local/目录下。
 
 - 在安装文件夹主目录，执行`sh build.sh` ，建立集群镜像（执行过程中共有50多个步骤，需确保每个步骤都成功才算成功）
-- 执行完后可通过docker images查看到名字为cluster的image
+- 执行完后可通过`docker images`查看到名字为cluster的image
 
 **可能出现的问题:**
 
@@ -74,15 +74,15 @@
 
 Window docker在自动分配容器地址时会出现地址重叠问题，因此为了保险起见，配置静态ip，防止容器地址跳动。该网桥只能创建一次。 
 
-- 执行`build_network.sh`脚本，**创建名称为 shadownet的网桥，静态IP域为172.18.0.0/16。**docker 默认的网桥为docker0，域为172.17.0.1开始的ip，根据容器创建的先后顺序自动分配ip
+- 执行`build_network.sh`脚本，**创建名称为 shadownet的网桥，静态IP域为172.18.0.0/16** docker 默认的网桥为docker0，域为172.17.0.1开始的ip，根据容器创建的先后顺序自动分配ip
 
 >      sh build_network.sh  //在安装文件目录执行该脚本
 
 ### （6）执行run_container脚本
 
-启动容器并进行端口映射。
+该脚本用于启动容器并进行端口映射。
 
-- 安装主目录执行run_container.sh脚本，通过`docker ps`查看`mysql`、`hadoop-master`、`hadoop-slave1`、`hadoop-slave2`容器是否启动
+- 在安装主目录中执行run_container.sh脚本，通过`docker ps`查看`mysql`、`hadoop-master`、`hadoop-slave1`、`hadoop-slave2`容器是否启动
 
 - 进入`hadoop-master`容器
 `docker exec -it hadoop-master /bin/bash` 检查master、slave1、slave2容器是否启动了ssh server（具体方法参照下方可能出现的问题的步骤执行）。以hadoop-master容器为例：检查如下命令，是否成功跳转
@@ -108,12 +108,14 @@ Window docker在自动分配容器地址时会出现地址重叠问题，因此�
 
 ### （7）导入数据库到mysql容器 ###
 
-初始化数据库
+该脚本用于初始化数据库
 
 - 在安装目录下执行 `sh init_mysql.sh`. 
 
-- 查看oozie数据库及studio数据库是否存在
->     show databases;  
+- 进入mysql容器，登入mysql，查看oozie数据库及studio数据库是否存在
+>     docker exec -it mysql /bin/bash;  //进入mysql容器
+>     mysql -uroot -p111111  //登入mysql 
+>     show databases;   //查看mysql中的表
 
 **可能出现的问题:**
 
@@ -128,13 +130,15 @@ Window docker在自动分配容器地址时会出现地址重叠问题，因此�
 
 ### （8）运行start-hadoop.sh脚本 ###
 
-启动hadoop集群和Spark集群
+该脚本用于启动hadoop集群和Spark集群
 
-- 进入hadoop-master容器根目录，`docker exec -it hadoop-master /bin/bash` 执行`sh start-hadoop.sh`脚本
+- 进入hadoop-master容器根目录， 执行start-hadoop.sh脚本
+>     docker exec -it hadoop-master /bin/bash //进入hadoop-master容器根目录
+>     sh start-hadoop.sh  //执行start-hadoop脚本
 
-- 访问[192.168.99.100:50070](192.168.99.100：50070)，其中IP地址为windows docker安装的默认ip，端口号为hadoop namenode的端口。 查看网页的Datanodes是否正常
+- 在Windows系统下访问[192.168.99.100:50070](192.168.99.100：50070)Hadoop主页，该IP地址为windows docker安装的默认ip，端口号为hadoop namenode的端口。 进入网页之后选择Datanodes Tab，查看网页的Datanodes是否正常
 
-- 执行run-wordcount.sh进行hdfs文件上传测试，在hadoop网页上，Utility->Browers File System中能看到/user/root/input下有文件，则成功
+- 在hadoop-master容器根目录下执行run-wordcount.sh进行hdfs文件上传测试，在hadoop主页上，进入Utility->Browers File System中能看到/user/root/input下有文件，则成功
 
 **可能出现的问题:**
 
@@ -145,20 +149,20 @@ Window docker在自动分配容器地址时会出现地址重叠问题，因此�
 
 ### （9）运行start-oozie.sh脚本 ###
 
-启动oozie和tomcat
+该脚本用于启动oozie和tomcat
 
-- 进入在hadoop-master容器根目录，执行start-oozie.sh脚本
+- 进入hadoop-master容器根目录，执行start-oozie.sh脚本
 
-- 执行如下查看oozie status命令，看oozie是否成功
+- 执行上述脚本成功后，通过查看oozie status命令，看oozie是否成功
 
 >     oozie admin -oozie http://hadoop-master:11000/oozie -status 
->     System mode:NORMAL //显示正常结果
+>     System mode:NORMAL //显示正常结果，oozie状态正常
 
-- 打开[http://192.168.99.100:11000/oozie/](http://192.168.99.100:11000/oozie/) 看是ooize启动否成功
+- 在Windows系统浏览器中打开[http://192.168.99.100:11000/oozie/](http://192.168.99.100:11000/oozie/) 进入Ooize Web Console
 
-- 查看oozie上是否有名字为shell-wf的任务，且执行成功
+- 在Oozie Web Console的workflow jobs中查看是否有名字为shell-wf的任务，且该任务的状态为SUCCESS，若是则表示Oozie启动成功
 
-- 打开[http://192.168.99.100:18080](http://192.168.99.100:18080)看tomcat是否启动成功
+- 在Windows系统浏览器中打开[http://192.168.99.100:18080](http://192.168.99.100:18080)Tomcat主页，若显示成功则表示tomcat启动成功
 
 **可能出现的问题:**
 
@@ -180,10 +184,14 @@ Window docker在自动分配容器地址时会出现地址重叠问题，因此�
 >     192.168.99.100  mysql  
 >     192.168.99.100  hadoop-master 
 
-### （11）访问BDA系统主页 ###
+### （11）访问EML系统主页 ###
 
-- 打开[http://hadoop-master:18080/EMLStudio/](http://hadoop-master:18080/EMLStudio/) 看是否能访问Easy Machine Learning主页
+- 在Windows系统中用Chrome浏览器（非Chrome浏览器打开页面可能会导致部分功能显示不正常）打开[http://hadoop-master:18080/EMLStudio/](http://hadoop-master:18080/EMLStudio/) 看是否能访问Easy Machine Learning主页
 - 默认登入账号：`bdaict@hotmail.com`；密码:`bdaict`
+
+### (12) 执行系统job ###
+- 登入EML系统后，点击左侧侧边栏的example，点击上面的任务进行显示
+- 点击绘图区下方的`Clone`按钮，提交job，若job运行成功（全部节点显示绿色）则表示系统搭建成功
 
 **可能出现的问题:**
 
