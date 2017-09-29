@@ -136,7 +136,7 @@ Window docker在自动分配容器地址时会出现地址重叠问题，因此�
 >     docker exec -it hadoop-master /bin/bash //进入hadoop-master容器根目录
 >     sh start-hadoop.sh  //执行start-hadoop脚本
 
-- 在Windows系统下访问[192.168.99.100:50070](192.168.99.100：50070)Hadoop主页，该IP地址为windows docker安装的默认ip，端口号为hadoop namenode的端口。 进入网页之后选择Datanodes Tab，查看网页的Datanodes是否正常
+- 在Windows系统下访问[192.168.99.100:50070](192.168.99.100：50070)（**Hadoop主页**），该IP地址为windows docker安装的默认ip，端口号为hadoop namenode的端口。 进入网页之后选择Datanodes Tab，查看网页的Datanodes是否正常
 
 - 在hadoop-master容器根目录下执行run-wordcount.sh进行hdfs文件上传测试，在hadoop主页上，进入Utility->Browers File System中能看到/user/root/input下有文件，则成功
 
@@ -162,7 +162,7 @@ Window docker在自动分配容器地址时会出现地址重叠问题，因此�
 
 - 在Oozie Web Console的workflow jobs中查看是否有名字为shell-wf的任务，且该任务的状态为SUCCESS，若是则表示Oozie启动成功
 
-- 在Windows系统浏览器中打开[http://192.168.99.100:18080](http://192.168.99.100:18080)Tomcat主页，若显示成功则表示tomcat启动成功
+- 在Windows系统浏览器中打开[http://192.168.99.100:18080](http://192.168.99.100:18080)（**Tomcat主页**），若显示成功则表示tomcat启动成功
 
 **可能出现的问题:**
 
@@ -189,9 +189,9 @@ Window docker在自动分配容器地址时会出现地址重叠问题，因此�
 - 在Windows系统中用Chrome浏览器（非Chrome浏览器打开页面可能会导致部分功能显示不正常）打开[http://hadoop-master:18080/EMLStudio/](http://hadoop-master:18080/EMLStudio/) 看是否能访问Easy Machine Learning主页
 - 默认登入账号：`bdaict@hotmail.com`；密码:`bdaict`
 
-### (12) 执行系统job ###
-- 登入EML系统后，点击左侧侧边栏的example，点击上面的任务进行显示
-- 点击绘图区下方的`Clone`按钮，提交job，若job运行成功（全部节点显示绿色）则表示系统搭建成功
+###  （12）执行系统job ###
+- 登入EML系统后，点击左侧侧边栏的`Job->examples`，点击上面的任务进行显示
+- 点击绘图区下方的`Clone`按钮，再点击`Submit`按钮提交job，若job运行成功（全部节点显示绿色）则表示系统搭建成功
 
 **可能出现的问题:**
 
