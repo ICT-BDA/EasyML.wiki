@@ -17,7 +17,7 @@
 ### （2）安装mysql数据库镜像 ###
 
 
-- 点击Docker Quickstart Terminal.exe，从CMD Line中进入安装主文件夹**（指网盘上下载的EML安装包解压之后的目录，/EML/Environment/）**目录
+- 点击Docker Quickstart Terminal.exe，从CMD Line中进入安装主文件夹（**指网盘上下载的EML安装包解压之后的目录，/EML/Environment/**）目录
 
 **a、在线安装**
 
