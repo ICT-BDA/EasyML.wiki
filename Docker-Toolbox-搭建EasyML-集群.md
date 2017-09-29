@@ -243,7 +243,7 @@ Window docker在自动分配容器地址时会出现地址重叠问题，因此�
 ### 重启电脑或关闭docker，保存docker状态流程
 
 - 打开Orcle VM VirtualBox，右键Default虚拟机，退出，保存状态，使得Default虚拟机休眠
-- 重启电脑之后，只需打开Oracle VM VirtualBox，右键Default虚拟机启动，即可直接打开BDA系统
+- 重启电脑之后，只需打开Oracle VM VirtualBox，右键Default虚拟机启动，即可直接打开EML系统
 
 ### 重启电脑或关闭docker，未保存docker状态，部署EasyML流程
 
