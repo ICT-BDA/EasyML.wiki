@@ -10,9 +10,9 @@
 
 **注：关于版本（执行步骤一致，仅容器个数不一致）**
 
-  a、简化版Docker安装（仅保留hadoop-master）：[下载链接](https://pan.baidu.com/s/1b3kMAU)
+  a、简化版Docker安装（仅保留hadoop-master，目前该版本仅支持1.0.0）：[下载链接](https://pan.baidu.com/s/1c1YVTHe)
 
-  b、分布式版Docker安装（1个hadoop-master,2个hadoop-slave）：[下载链接](https://pan.baidu.com/s/1miFXzVq)
+  b、分布式版Docker安装（1个hadoop-master,2个hadoop-slave,可下载最新版本）：[下载链接](https://pan.baidu.com/s/1bpMwYSJ )
 
 ### （2）安装mysql数据库镜像 ###
 
@@ -23,7 +23,7 @@
 
 - 从docker hub 上拉取镜像
 
->      docker pull nkxujun/mysql_eml
+>      docker pull nkxujun/mysql_eml:version_number（默认为latest）
 >      docker images //查看是否下载成功
 
 **b、离线安装（百度网盘已提供该文件）**
@@ -41,7 +41,7 @@
 **a、在线安装**
 
 - 从docker hub 上拉取镜像
->      docker pull nkxujun/ubuntu_eml
+>      docker pull nkxujun/ubuntu_eml:version_number（默认为latest）
 >      docker images //查看是否下载成功
 
 **b、离线安装（百度网盘已提供该文件）**
@@ -50,13 +50,6 @@
 
 >      docker load --input ubuntu_eml.tar
 >      docker images //查看是否导入成功
-
-**可能出现的问题:**
-
-
-- **docker pull时出现connection reset at peer.（连接失败）** 
->      docker login登入docker账号
->      docker pull ubuntu:latest
 
 
 ### （4）执行build.sh脚本 ###
