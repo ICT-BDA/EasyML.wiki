@@ -5,7 +5,7 @@
     * [EasyML User's Guide](EasyML-User's-Guide)
     * [Simple Examples of EasyML](Simple-Examples-of-EasyML)
     * [Docker Installation for Distributed EasyML Cluster](利用docker部署分布式EasyML集群)
-    * [Ambari Installation for Distributed EasyML Cluster](Ambari-Installation-for-EasyML-Cluster)
+    * [Ambari Installation for Distributed EasyML Cluster](Ambari-Installation-for-Distributed-EasyML-Cluster)
 
 * **Tips For Developers**
     * [Debug Tips For EasyML](Debug-Tips-For-EasyML)
