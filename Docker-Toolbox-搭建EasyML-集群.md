@@ -10,7 +10,7 @@
 
 **注：关于版本（执行步骤一致，仅容器个数不一致）**
 
-  a、简化版Docker安装（仅保留hadoop-master，目前该版本仅支持1.0.0）：[下载链接](https://pan.baidu.com/s/1c1YVTHe)
+  a、简化版Docker安装（仅保留hadoop-master，目前该版本仅支持1.0.0）：[下载链接](https://pan.baidu.com/s/1c2pTUvu)
 
   b、分布式版Docker安装（1个hadoop-master,2个hadoop-slave,可下载最新版本）：[下载链接](https://pan.baidu.com/s/1bpMwYSJ )
 
