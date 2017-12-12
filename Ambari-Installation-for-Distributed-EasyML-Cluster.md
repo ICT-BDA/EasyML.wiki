@@ -399,7 +399,9 @@ hadoop有一个自带的wordcount程序可用于验证。文件地址为/usr/hdp
 # sudo -u hdfs hadoop fs -mkdir /EML/Data
 # sudo -u hdfs hadoop fs -mkdir /EML/Modules
 ```
-
+##### 设置权限
+`# sudo -u hdfs hadoop fs -chown -R root:hdfs /EML`<br>
+`# sudo -u hdfs hadoop fs -chmod 777 /EML`
 
 
 
