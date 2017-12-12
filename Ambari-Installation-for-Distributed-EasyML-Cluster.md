@@ -312,7 +312,7 @@ GRANT ALL PRIVILEGES ON *.* TO 'ambari'@'master.easyml';
 
 ##### 重启
 `# ambari-server restart`
-#### 2.6 部署一个Hadoop 2.x集群
+### 2.6 部署一个Hadoop 2.x集群
 
 #### 2.6.1 开启Ambari安装向导
 登录 Ambari 之后，点击按钮“Launch Install Wizard”，就可以开始创建属于自己的大数据平台。
@@ -391,8 +391,14 @@ Ambari 会开始安装选择的 Service 到 Ambari Agent 的机器。这里可�
 hadoop有一个自带的wordcount程序可用于验证。文件地址为/usr/hdp/2.5.0.0-1245/hadoop-mapreduce/，文件名为hadoop-mapreduce-examples-2.7.3.2.5.0.0-1245.jar
 `# hadoop jar /usr/hdp/2.5.0.0-1245/hadoop-mapreduce/hadoop-mapreduce-examples-2.7.3.2.5.0.0-1245.jar wordcount /hdfstest/file1.txt /hdfstest/output`
 
-
-
+## 三、EasyML部署
+### 3.1 hadoop创建文件夹
+##### 创建EML相关文件夹
+```
+# sudo -u hdfs hadoop fs -mkdir /EML
+# sudo -u hdfs hadoop fs -mkdir /EML/Data
+# sudo -u hdfs hadoop fs -mkdir /EML/Modules
+```
 
 
 
