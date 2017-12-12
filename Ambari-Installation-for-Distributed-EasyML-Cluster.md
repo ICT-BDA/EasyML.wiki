@@ -396,6 +396,7 @@ hadoop有一个自带的wordcount程序可用于验证。文件地址为/usr/hdp
 ##### 创建EML相关文件夹
 ```
 # sudo -u hdfs hadoop fs -mkdir /EML
+# sudo -u hdfs hadoop fs -mkdir /EML/oozie
 # sudo -u hdfs hadoop fs -mkdir /EML/Data
 # sudo -u hdfs hadoop fs -mkdir /EML/Modules
 ```
@@ -403,7 +404,17 @@ hadoop有一个自带的wordcount程序可用于验证。文件地址为/usr/hdp
 `# sudo -u hdfs hadoop fs -chown -R root:hdfs /EML`<br>
 `# sudo -u hdfs hadoop fs -chmod 777 /EML`
 
+### 3.2 安装Spark
+Spark的安装比较简单，推荐使用的版本是1.6.1，主要就是解压安装包，根据当前环境，配置环境变量SPARK_HOME，配置conf目录下的spark-env，spark-defaults.conf，slave，core-site。配置好后将conf目录拷贝到集群中其他机器的相应位置。
+注意：需要配置history server
 
+### 3.3 配置MySQL
+执行文件[main.sql](https://github.com/ICT-BDA/EasyML/blob/master/mysql/main.sql)
+
+### 3.4 部署Tmocat
+1. 安装tomcat，过程比较简单，就是解压一下tar包，然后在conf/server.xml中更改默认端口8080到18080，原因是Ambari Web服务占用了8080。启动服务：bin/startup.sh.
+
+2. 在对EML工程进行`compile`与`gwt:compile`后，通过Export->Web->WAR file打成war包，并放到tomcat根目录下的webapps目录下。接着查看EML首页
 
 [chhostname]:http://otn0ti3rn.bkt.clouddn.com/chhostname.png
 [chnetwork]:http://otn0ti3rn.bkt.clouddn.com/chnetwork.png
