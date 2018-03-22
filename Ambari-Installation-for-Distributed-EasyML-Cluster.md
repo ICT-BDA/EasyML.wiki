@@ -402,7 +402,7 @@ hadoop有一个自带的wordcount程序可用于验证。文件地址为/usr/hdp
 ```
 ##### 设置权限
 `# sudo -u hdfs hadoop fs -chown -R root:hdfs /EML`<br>
-`# sudo -u hdfs hadoop fs -chmod 777 /EML`
+`# sudo -u hdfs hadoop fs -chmod -R 777 /EML`
 
 ### 3.2 安装Spark
 Spark的安装比较简单，推荐使用的版本是1.6.1，主要就是解压安装包，根据当前环境，配置环境变量SPARK_HOME，配置conf目录下的spark-env，spark-defaults.conf，slave，core-site。配置好后将conf目录拷贝到集群中其他机器的相应位置。
