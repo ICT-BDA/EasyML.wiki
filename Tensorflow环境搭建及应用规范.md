@@ -69,11 +69,6 @@ index = int(sys.argv[4])
 
 index 的具体含义可以参考 tensorflow [数据并行](https://www.tensorflow.org/versions/r1.0/api_docs/python/tf/train/Server#__init__) 中 index 的定义。tensorflow 数据并行的具体写法，可以参考 [这份代码](https://github.com/ischlag/distributed-tensorflow-example/blob/master/example.py)
 
-_**上述额外参数用户只需要在脚本中接收并使用，具体的参数值EasyML平台会传递给用户，用户无需考虑具体参数值的获取。**_
-
-**EasyML1.2.0及以上版本的Docker安装包中自带了Tensorflow数据分布示例，大家也可访问我们的[对外在线服务](http://159.226.40.104:18080/dev/)中的examples示例【示例】CNN_Tensorflow(数据分布)**
-
-
 ### 模型分布
 模型分布的代码中除了用户规定之外的输入，需要加入一个额外参数** commit_ip 表示该任务提交的 ip 节点**，**该参数的位置同样在最后** 例如用户需要接受输入文件和模型保存的位置，则 python 文件接受参数的部分可以表示为：
 
@@ -91,6 +86,7 @@ with tf.Session(target="grpc://" + commit_ip) as sess:
     # your code here
 ```
 
-_**上述额外参数用户只需要在脚本中接收并使用，具体的参数值EasyML平台会传递给用户，用户无需考虑具体参数值的获取。**_
+### 注意事项
+- _**上述模型分布和数据分布所需要的额外参数用户只需要在脚本中接收并使用，具体的参数值EasyML平台会传递给用户，用户无需考虑具体参数值的获取。**_
 
-**EasyML1.2.0及以上版本的Docker安装包中自带了Tensorflow模型分布示例，大家也可访问我们的[对外在线服务](http://159.226.40.104:18080/dev/)中的examples示例【示例】CNN_Tensorflow(模型分布)**
+- **EasyML1.2.0及以上版本的Docker安装包中自带了Tensorflow模型分布和数据分布的示例，当然大家也可访问我们的[对外在线服务](http://159.226.40.104:18080/dev/)中的examples示例【示例】CNN_Tensorflow(模型分布)、【示例】CNN_Tensorflow(数据分布)**
